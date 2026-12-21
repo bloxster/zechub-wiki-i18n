@@ -17,8 +17,8 @@ export const DATA_URL = {
     "https://api.github.com/repos/ZecHub/zechub-wiki/commits?path=public/data/zcash/shielded_supply.json",
   namadaSupplyUrl: "/data/namada/namada_supply.json",
   blockchainInfoUrl: "/api/blockchain-info",
-  blockchairUrl:
-    "https://api.blockchair.com/zcash/stats?key=A___BSUvItAryqGUly87HbpTMKef25ug",
+  // Keyless ZecBlock data, proxied server-side (see pages/api/blockchain-data).
+  blockchairUrl: "/api/blockchain-data",
   namadaRewardUrl: "/data/namada/namada_rewards_rate.json",
   blockFeesUrl: "/data/zcash/blockFeesZEC.json",
   networkSolpsUrl: "/data/zcash/networksolps.json",
@@ -58,8 +58,8 @@ export const DATE_URL = {
   namadaSupplyUrl:
     "https://api.github.com/repos/ZecHub/zechub-wiki/commits?path=public/data/namada/namada_supply.json&per_page=1",
   blockchainInfoUrl: "/api/blockchain-info",
-  blockchairUrl:
-    "https://api.blockchair.com/zcash/stats?key=A___NwjLQ29USRVGxzBQd2QoFvxSRNSk",
+  // Keyless ZecBlock data, proxied server-side (see pages/api/blockchain-data).
+  blockchairUrl: "/api/blockchain-data",
   namadaRewardUrl:
     "https://api.github.com/repos/ZecHub/zechub-wiki/commits?path=public/data/namada/namada_rewards_rate.json&per_page=1",
   zcashShieldedStatsUrl:

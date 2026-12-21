@@ -1,9 +1,9 @@
 export interface BlockchainInfo {
   blocks: number;
-  transactions_24h: number;
-  market_cap_usd: number;
-  market_price_usd: number;
-  market_price_btc: number;
+  transactions_24h: number | null;
+  market_cap_usd: number | null;
+  market_price_usd: number | null;
+  market_price_btc: number | null;
 }
 
 export type PoolKey = "default" | "sprout" | "sapling" | "orchard";

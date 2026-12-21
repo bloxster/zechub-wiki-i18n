@@ -118,7 +118,7 @@ export function ZcashMetrics(props: ZcashStatisticsPorps) {
     },
     {
       label: metricT?.transactions24h || "24h Transactions",
-      value: blockchainInfo?.transactions_24h.toLocaleString() ?? notAvailable,
+      value: blockchainInfo?.transactions_24h?.toLocaleString() ?? notAvailable,
       icon: <Activity size={18} />,
     },
     {
